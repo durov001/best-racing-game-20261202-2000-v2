@@ -1,4 +1,4 @@
-# BRINEBREAK — Saltworks Grand Prix
+# TURBO SALT PRO
 
 [![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 [![rank](https://make.fun/badge/best-racing-game-20261202-2000/durov001/best-racing-game-20261202-2000-v2/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
@@ -7,7 +7,7 @@
 Built for the [make.fun "Make the best racing game" bounty](https://make.fun/bounty/best-racing-game-20261202-2000).
 
 A top-down-to-chase arcade racer for the make.fun `best-racing-game-20261202-2000`
-bounty (V2 resubmit rebuild). Pick a circuit, pick a car in the SOLSTICE GP
+bounty (V2 resubmit rebuild). Pick a circuit, pick a car in the TURBO SALT PRO
 garage, and race 5 rivals through the salt flats. Every corner calls its apex
 speed in the Pilot Book — brake to it and you bank **APEX NAILED +250** plus a
 small boost; overshoot it and you lose 0.8 s.
