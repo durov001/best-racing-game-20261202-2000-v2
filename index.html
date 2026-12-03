@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BRINEBREAK — Saltworks Grand Prix</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #0d1b2e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #wrap { width: 1024px; height: 640px; }
+  canvas { display: block; width: 1024px; height: 640px; background: #0d1b2e; }
+  #autotest { display: none; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1024" height="640"></canvas>
+  <pre id="autotest"></pre>
+</div>
+<script src="js/data.js"></script>
+<script src="js/track.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/art.js"></script>
+<script src="js/render.js"></script>
+<script src="js/render2.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
